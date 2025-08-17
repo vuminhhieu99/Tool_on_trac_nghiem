@@ -51,607 +51,308 @@ export default {
     const currentAnswers = ref([])
     const isSubmitted = ref(false)
     const questions = ref([
-    {
-    "question": "Joe has become very fat recently. - Yes, it’s because she drinks _____ beer.",
-    "options": ["many", "a lot of", "much", "some"],
-    "correctAnswer": 1
+  {
+    "question": "Come on, Fred! Get ___ on! I can’t wait here all day.",
+    "options": ["moving", "a move", "some moves", "your moves"],
+    "correctAnswer": 0
   },
   {
-    "question": "Could I ______ your phone? My battery is dead.",
+    "question": "He got the ___ for constantly being late.",
+    "options": ["bag", "pouch", "sack", "purse"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Could I ___ your phone? My battery’s dead.",
     "options": ["borrow", "lend", "hire", "rent"],
     "correctAnswer": 0
   },
   {
-    "question": "We didn’t spend much money, only ______.",
-    "options": ["a little", "a few", "few", "little"],
-    "correctAnswer": 0
+    "question": "If someone is not likely to pass an exam, we say his chances are ___.",
+    "options": ["frail", "slim", "weak", "faint"],
+    "correctAnswer": 1
   },
   {
-    "question": "Jenifer is ______ much progress with her Spanish.",
-    "options": ["making", "doing", "having", "taking"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "People _____ outlook on life is optimistic are usually happy people.",
-    "options": ["whom", "who", "which", "whose"],
+    "question": "I didn’t want to be disturbed, so I __ my mobile phone.",
+    "options": ["turned out", "turned up", "switched on", "switched off"],
     "correctAnswer": 3
   },
   {
-    "question": "The hotel is so expensive, they _____ sixty pounds for bed and breakfast.",
-    "options": ["take", "pay", "cost", "charge"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "This factory has increased its ______ by 20 percent this year.",
-    "options": ["make-up", "product", "output", "exposure"],
+    "question": "Jenifer is ___ much progress with her Spanish.",
+    "options": ["having", "doing", "making", "taking"],
     "correctAnswer": 2
   },
   {
-    "question": "Please wait for a moment! It ______ heavily.",
-    "options": ["is raining", "rains", "was raining", "will rain"],
-    "correctAnswer": 0
+    "question": "There was a man sitting on the pier earlier. He was __ a painting of the boats.",
+    "options": ["taking", "having", "doing", "making"],
+    "correctAnswer": 3
   },
   {
-    "question": "______, I can’t go to the conference as I’ve got to go to Sydney on business.",
-    "options": ["Badly", "Personally", "Unfortunately", "Suddenly"],
+    "question": "Dinner will be ready but __ we have time for a drink before then.",
+    "options": ["suddenly", "currently", "lately", "presently"],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Joe has become very fat recently. – Yes, it’s because she drinks __ beer.",
+    "options": ["plenty", "much", "a lot of", "many"],
     "correctAnswer": 2
   },
   {
-    "question": "The woman _____ purse I found has offered to give me a reward.",
-    "options": ["who", "whose", "which", "that"],
+    "question": "She walked down the street, stopping often to look at the __ windows.",
+    "options": ["shop’s", "shops’", "shop", "shops"],
     "correctAnswer": 1
   },
   {
-    "question": "Thousands of buildings fell down during a severe _____.",
-    "options": ["rain", "earthquake", "flood", "wind"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "I _____ my plane and I had to wait twelve hours for the next one.",
-    "options": ["refused", "lost", "caught", "missed"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "Be careful with your gun, you may _____ somebody.",
-    "options": ["hurt", "injure", "wound", "ache"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "I had a really bad cold yesterday so I had to _____ some medicine.",
-    "options": ["catch", "give", "drink", "take"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "You can’t tell what someone is like from their _____.",
-    "options": ["looking", "personality", "character", "appearance"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "Mary is a friendly girl who _____ everyone she meets.",
-    "options": ["goes out", "gets on with", "gets over", "gets well with"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "I’ll get my husband a shirt for his birthday _____ I find something better.",
-    "options": ["until", "unless", "although", "if"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "I don’t mind you _____ home late as long as you don’t make so much noise.",
-    "options": ["went", "to go", "go", "going"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "If someone _____ into the store, smile and say ‘May I help you?’",
-    "options": ["come", "comes", "would come", "came"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "_____ you _____ this program or can I turn the TV off?",
-    "options": ["Do/ watch", "Did/ watch", "Were/ watching", "Are/ watching"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "You are late again. Try to be _____ in the future.",
-    "options": ["punctual", "certain", "accurate", "right"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Even when parents no longer live together, they each other to be _____ for children.",
-    "options": ["perfect", "powerful", "responsible", "available"],
+    "question": "They search __ for the missing documents but they were never found.",
+    "options": ["up and down", "back and forth", "high and low", "to and for"],
     "correctAnswer": 2
   },
   {
-    "question": "She’s the most ______ secretary I’ve ever had.",
-    "options": ["efficient", "working", "industrial", "practiced"],
+    "question": "The CEO of the company ___ some interesting observations during his visit to our department.",
+    "options": ["made", "had", "did", "took"],
     "correctAnswer": 0
   },
   {
-    "question": "I am sorry. I forgot ______ a table at the restaurant for you.",
-    "options": ["reserve", "to be reserved", "reserving", "to reserve"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "If you go to the gym _____, your level of fitness will improve.",
-    "options": ["normal", "normally", "regular", "regularly"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "A (n) _____ person likes arguing and can be violent.",
-    "options": ["talkative", "generous", "active", "aggressive"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "My father can’t eat shrimps because he’s allergic _____ them.",
-    "options": ["of", "to", "on", "by"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "The children felt _____ when their mother came back home.",
-    "options": ["interesting", "excited", "exciting", "excitedly"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "You look hot in that coat. Why don’t you _____?",
-    "options": ["put it on", "take it off", "put it away", "take it out"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "My mum _____ the bus to work every morning, but Dad drives.",
-    "options": ["goes", "catches", "runs", "does"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "We _____ our money going to that movie. It’s boring.",
-    "options": ["paid", "wasted", "spent", "used"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "Ms. Smith was very _____ when she received the wrong letter.",
-    "options": ["confusing", "confused", "confuse", "confuses"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "I finally managed _____ my passport and then left for the airport.",
-    "options": ["to find", "finding", "find", "to finding"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Lisa has been having dance classes _____ she was 4 years old.",
-    "options": ["for", "when", "from", "since"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "She was unable to warn her mother that she would be late because the telephone was _____.",
-    "options": ["out of work", "out of order", "off work", "off duty"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "What _____ milk shake do you want strawberry, chocolate or orange?",
-    "options": ["taste", "type", "flavor", "kind"],
+    "question": "They were all run __ their feet during the election campaign.",
+    "options": ["into", "off", "down", "over"],
     "correctAnswer": 2
   },
   {
-    "question": "Because his argument was so confusing, _____ people understand it.",
-    "options": ["much", "few", "little", "many"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "I promised to phone my friends tonight so I mustn’t forget. Please _____ me!",
-    "options": ["remember", "remind", "report", "repeat"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "The village was _____ destroyed in an earthquake.",
-    "options": ["completely", "complete", "quite", "very"],
+    "question": "Some of the names on the list had been crossed ___.",
+    "options": ["out", "on", "from", "away"],
     "correctAnswer": 0
   },
   {
-    "question": "I’ll show you around the city when you _____ to visit me.",
-    "options": ["will be coming", "are coming", "will come", "come"],
+    "question": "I know that smoking is bad for my health, and I really want to ___.",
+    "options": ["leave out it", "give up it", "leave it out", "give it up"],
     "correctAnswer": 3
   },
   {
-    "question": "We decided not to go camping because of the _____ rain.",
-    "options": ["great", "heavy", "amount", "extra"],
-    "correctAnswer": 1
+    "question": "I can’t study because my little sister won’t leave me alone. She’s a pain in the __.",
+    "options": ["neck", "ankle", "head", "elbow"],
+    "correctAnswer": 0
   },
   {
-    "question": "Watch out! or you _____ off the boat.",
-    "options": ["are falling", "fall", "are going to fall", "will fall"],
+    "question": "Can I use your phone? – I’m afraid not. It’s out of __ at the moment.",
+    "options": ["order", "connection", "line", "function"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "I locked the door and left him by __.",
+    "options": ["itself", "myself", "ourselves", "himself"],
     "correctAnswer": 3
   },
   {
-    "question": "It soon became _____ that no one was going to come to her party.",
-    "options": ["clear", "really", "regular", "hardly"],
+    "question": "She’s __ out for lunch – she’ll be back at two o’clock.",
+    "options": ["gone", "been", "be", "get"],
     "correctAnswer": 0
   },
   {
-    "question": "Sam was _____ when she fell off the horse.",
-    "options": ["embarrassed", "annoying", "embarrassing", "disappointed"],
+    "question": "The secretary told me to hold __ while she tried to find you.",
+    "options": ["the line", "on to the line", "the phone", "on to the phone"],
     "correctAnswer": 0
   },
   {
-    "question": "My father bought a motorbike _____ costs two thousand dollars.",
-    "options": ["whose", "who", "which", "of which"],
+    "question": "She’s the most __ secretary I’ve ever had.",
+    "options": ["efficient", "practiced", "industrial", "working"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "We didn’t spend much money, only ___.",
+    "options": ["a few", "few", "a little", "little"],
     "correctAnswer": 2
   },
   {
-    "question": "Our flight from Amsterdam to London was delayed _____ the heavy fog.",
-    "options": ["because of", "in spite of", "because", "although"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Bob is a person _____ friends trust him.",
-    "options": ["whom", "where", "whose", "that"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "It rained so _____ that after only half an hour everywhere was flooded.",
-    "options": ["heavily", "suddenly", "more heavily", "hardly"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "For Christmas, I got _____ book and _____ latest CD by my favorite band.",
-    "options": ["-/ a", "a/ the", "a/ a", "-/ the"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "She has been sleeping for 10 hours. You _____ wake her up.",
-    "options": ["must", "shouldn’t", "would like to", "might"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "This shirt is too _____ around the neck. I can’t breathe!",
-    "options": ["tight", "practical", "rough", "smooth"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "The weather has been _____ since the beginning of this summer.",
-    "options": ["disappointed", "disappoint", "disappointment", "disappointing"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "Paul was so _____ with his exam results that he didn’t smile the whole week.",
-    "options": ["delighted", "delighting", "disappointed", "disappointing"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "She spoke quietly to him _____ nobody else could hear a word.",
-    "options": ["because", "although", "so that", "which"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "It is _____ to listen to him boasting hours and hours about his business.",
-    "options": ["boring", "bored", "fascinating", "fascinated"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "She finally _____ the job because she couldn’t stand its high pressure.",
-    "options": ["accepted", "adopted", "admitted", "quit"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "This skirt looks nice. Would you like to _____ it on?",
-    "options": ["take", "dress", "try", "put"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "He never goes to bed _____ he finishes his homework.",
-    "options": ["if", "unless", "when", "while"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "We had a competition to see who could swim the _____.",
-    "options": ["farest", "farthest", "farther", "farer"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "To start the laptop, you _____ press the power button.",
-    "options": ["have to", "might", "need", "can"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "The bus _____ from High Street to Station Road is 60p.",
-    "options": ["cost", "payment", "fare", "charge"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "We had a long way to go so we _____ off very early.",
-    "options": ["took", "made", "set", "put"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "She spent the evening watching black and white films and ______ her nails.",
-    "options": ["having", "taking", "doing", "making"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "It’s better not to _____ things in case they are not returned.",
-    "options": ["let", "leave", "borrow", "lend"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "If you ______ yourself there is nothing in which you cannot succeed.",
-    "options": ["believe in", "bring in", "trust off", "get along with"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "After spending large sums of money redecorating their house, the Browns found themselves ______.",
-    "options": ["in public", "in debt", "in time", "in common"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "A car collided ______ a lorry on the motorway.",
-    "options": ["against", "into", "on", "with"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "There ______ four armchairs and a big table in her city hall.",
-    "options": ["is", "use to be", "be", "are"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "I am sure it’s good to be well-known, but _____ isn’t everything.",
-    "options": ["fame", "boss", "succeed", "knowledge"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "She’s ______ out for lunch, she’ll be back at 2 o’clock.",
-    "options": ["gone", "be", "get", "been"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "My car would not start, ______ Jenny’s started immediately.",
-    "options": ["however", "nevertheless", "though", "whereas"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "I locked the door and left him by______.",
-    "options": ["myself", "itself", "ourselves", "himself"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Welcome you all to my city! I hope you will make ______ at home.",
-    "options": ["yourselves", "yourself", "myself", "ourselves"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "When Carlos was leaving, the whole family went to the airport to see him ______.",
-    "options": ["out", "on", "off", "away"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "We need a/ an ______ to take the people hurt in a road accident to hospital.",
-    "options": ["ambulance", "emergency", "remedy", "operation"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "The students are working ______ for the exam.",
-    "options": ["hard", "hardly", "strongly", "efficient"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "He’s just ______ to the bank so you could ask him to lend you some money.",
-    "options": ["been", "reached", "got", "gone"],
-    "correctAnswer": 3
-  },
-  {
-    "question": "You should eat a variety of foods to stay ______.",
-    "options": ["strongly", "healthful", "healthy", "wealthy"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "Every time she’s late, she says it’s because her alarm clock didn’t ______.",
+    "question": "Every time she’s late, she says it’s because her alarm clock didn’t __.",
     "options": ["come on", "go off", "make out", "carry on"],
     "correctAnswer": 1
   },
   {
-    "question": "Why don’t you ______ badminton or swimming? You need more exercise.",
-    "options": ["take off", "take after", "take up", "take on"],
+    "question": "There __ a table and three chairs in her new bedroom.",
+    "options": ["is", "be", "use to be", "are"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "The bus stop wasn’t near the hotel, so we had to walk __ way.",
+    "options": ["a long enough", "a quite long", "quite a long", "an enough long"],
     "correctAnswer": 2
   },
   {
-    "question": "He is looking for a part-time job _____ gain some practical experience.",
-    "options": ["so that", "order to", "in order that", "so as to"],
+    "question": "Be careful on the highway this morning! You can’t __ far in this fog.",
+    "options": ["see", "stare", "look", "watch"],
     "correctAnswer": 0
   },
   {
-    "question": "Some of the names on the list had been crossed ______.",
-    "options": ["from", "out", "on", "away"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "I have a number of ______ to make about this restaurant so I want to see the manager.",
-    "options": ["complaints", "reclamations", "accusations", "claims"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "To our _____, Henry’s illness proved not to be as serious as we had feared.",
-    "options": ["relief", "eyes", "anxiety", "worried"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "There was ______ traffic, so the journey didn’t take very long.",
-    "options": ["no much", "little", "not many", "a little"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "Could you ______ the laundry today? We have no clean clothes.",
-    "options": ["do", "carry", "have", "make"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Apprentices are requested to do several year’s _____.",
-    "options": ["coaching", "education", "training", "formation"],
+    "question": "He drives __ when he’s in a hurry.",
+    "options": ["really fastly", "real fast", "really fast", "real fastly"],
     "correctAnswer": 2
   },
   {
-    "question": "She was in ________ of a large number of men.",
-    "options": ["management", "leadership", "direction", "charge"],
+    "question": "It’s extremely difficult to get a visa for Saudi Arabia. There’s a lot of ___.",
+    "options": ["green tape", "green ribbon", "red tape", "red ribbon"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "She was __ of deciding anything for herself.",
+    "options": ["incapable", "incompetent", "unable", "ineffective"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "When Carlos was leaving, the whole family went to the airport to see him ___.",
+    "options": ["out", "on", "away", "off"],
     "correctAnswer": 3
   },
   {
-    "question": "The problem is easy enough but ______ could answer it.",
-    "options": ["few", "many", "a lot of", "a little"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "You look _____ in that dress. Are you going to the party?",
-    "options": ["disappointed", "awful", "fantastic", "fascinating"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "Many different pieces of birds migrate everywhere ______ the cold weather.",
-    "options": ["avoiding", "avoid", "to avoid", "to avoiding"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "Your business card should have your contact ______.",
-    "options": ["figures", "information", "announcement", "report"],
+    "question": "Be careful with your gun, you may…somebody.",
+    "options": ["hurt", "injure", "ache", "wound"],
     "correctAnswer": 1
   },
   {
-    "question": "The food was great _____ it was very expensive.",
-    "options": ["despite", "in spite", "although", "however"],
+    "question": "While I was trying to help Tim with his maths, I got… because he wouldn’t pay attention to what I was saying.",
+    "options": ["annoying", "nervous", "impatient", "worried"],
     "correctAnswer": 2
   },
   {
-    "question": "George put his mobile phone on vibrate, ___ he didn’t want his teacher to hear if somebody called him.",
-    "options": ["because of", "because", "although", "in order to"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "You ______ go to the supermarket! I’ve already been to.",
-    "options": ["should", "mustn’t", "can’t", "needn’t"],
+    "question": "She has been sleeping for 10 hours! You… her up.",
+    "options": ["would like to wake", "shouldn’t wake", "might wake", "must wake"],
     "correctAnswer": 3
   },
   {
-    "question": "Parents today don’t have much time to ______ of their children.",
-    "options": ["look after", "take care", "care for", "all of the above"],
+    "question": "“I finally got all the books on the shelves.’’ “Look out! The ones on the top…’’",
+    "options": ["is falling", "are going to fall", "will fall", "are falling"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "I bought these shoes in the sale. They were a real…",
+    "options": ["bargain", "economy", "purpose", "cheap"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Bob is a person… friends trust him.",
+    "options": ["that", "whose", "whom", "where"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Leon never… about it, but he was once a world champion skier.",
+    "options": ["talks", "talked", "talk", "is talking"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "The problem is easy enough, but… students could answer it.",
+    "options": ["a lot of", "a little", "few", "many"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Mr. Dupont had no… how long it would take to drive downtown.",
+    "options": ["idea", "understanding", "knowledge", "belief"],
+    "correctAnswer": 0
+  },
+  {
+    "question": "I… my plane and I had to wait twelve hours for the next one.",
+    "options": ["lost", "caught", "refused", "missed"],
     "correctAnswer": 3
   },
   {
-    "question": "We learn foreign languages ______ know more about other people and countries.",
-    "options": ["so that", "in order to", "in order that", "so as"],
-    "correctAnswer": 1
+    "question": "My favourite… at school was history.",
+    "options": ["theme", "topic", "subject", "class"],
+    "correctAnswer": 2
   },
   {
-    "question": "Working all day and studying at night can be very ______.",
-    "options": ["stressful", "stressing", "stressed", "pressure"],
-    "correctAnswer": 0
+    "question": "James is going to be late. His car has…",
+    "options": ["broken out", "broken in", "broken down", "broken up"],
+    "correctAnswer": 2
   },
   {
-    "question": "Danise ______ at the stadium until she finds a better job.",
-    "options": ["is working", "was working", "works", "used to work"],
-    "correctAnswer": 0
+    "question": "Parents today don’t have much time to… of their children.",
+    "options": ["all of the above", "look after", "take care", "care for"],
+    "correctAnswer": 2
   },
   {
-    "question": "While I was trying to help Tom with his math, I got ____ because he wouldn’t pay attention to.",
-    "options": ["impressed", "worried", "worrying", "nervous"],
+    "question": "Even when parents no longer live together, they each continue to be … for their children.",
+    "options": ["available", "perfect", "powerful", "responsible"],
     "correctAnswer": 3
   },
   {
-    "question": "When I get home from work, I’m going to take a long ______ bath.",
-    "options": ["tiring", "tired", "relaxing", "relaxed"],
+    "question": "It was a … cold evening.",
+    "options": ["awful", "wonderfully", "terribly", "terrible"],
     "correctAnswer": 2
   },
   {
-    "question": "I don’t know much about computers so I asked the assistant for ______ advice.",
-    "options": ["a little", "a lot", "a few", "many"],
+    "question": "Alice finally … the job because she couldn’t stand its high pressure anymore.",
+    "options": ["accepted", "adopted", "quit", "admitted"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "The antibiotic penicillin was discovered … chance.",
+    "options": ["with", "on", "by", "of"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "She spoke quietly to him … nobody else could hear a word.",
+    "options": ["so that", "which", "although", "because"],
     "correctAnswer": 0
   },
   {
-    "question": "______ social networking site like Facebook or Twitter is very popular now.",
-    "options": ["Using", "To using", "Use", "Used"],
-    "correctAnswer": 0
+    "question": "Tony is very disappointed … the result of the exam.",
+    "options": ["of", "about", "with", "for"],
+    "correctAnswer": 2
   },
   {
-    "question": "Most of my friends are used ______ their summer vacation in the countryside.",
-    "options": ["spending", "to spend", "spend", "to spending"],
+    "question": "He never goes to bed … he finishes his homework.",
+    "options": ["while", "if", "when", "unless"],
     "correctAnswer": 3
   },
   {
-    "question": "If you are ______ Ms. Rogers, you will find her in the board room.",
-    "options": ["looking to", "looking for", "looking into", "looking at"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "Tony is very disappointed ______ the result of the exam.",
-    "options": ["with", "of", "for", "about"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Leon never ______ about it, but he was once a world champion skier.",
-    "options": ["is talking", "talked", "talk", "talks"],
+    "question": "Most of my friends are used … their summer vacation in the countryside.",
+    "options": ["to spend", "spending", "spend", "to spending"],
     "correctAnswer": 3
   },
   {
-    "question": "My clothes are too loose because I’ve ______ so much weight.",
-    "options": ["put on", "lost", "cut down", "taken off"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "Please _____ and see us some time. You’re always welcome.",
-    "options": ["come to", "come away", "come around", "come about"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "I had to give full _____ of my camera when I reported it stolen.",
-    "options": ["description", "information", "detail", "account"],
+    "question": "We decided not to go camping because of the … rain.",
+    "options": ["heavy", "great", "extra", "amount"],
     "correctAnswer": 0
   },
   {
-    "question": "I think there’s a picture of the hotel _____ the first page.",
-    "options": ["on", "at", "to", "in"],
+    "question": "Mothers used to stay home and had … of the home and children.",
+    "options": ["responsibility", "control", "power", "performance"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A … of fruit makes a more satisfying snack than a bar of chocolate.",
+    "options": ["lots", "piece", "can", "glass"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Did you hear the … news? Anna is going to be the new manager.",
+    "options": ["to surprise", "surprising", "surprise", "surprised"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How much do men share housework and the … of their children?",
+    "options": ["care", "attention", "belief", "notice"],
     "correctAnswer": 0
   },
   {
-    "question": "There’s no answer at the office. Let’s _____ Forster’s mobile.",
-    "options": ["to calling", "calling", "call", "to call"],
+    "question": "I feel like I have such … energy that I wonder if I’m getting sick.",
+    "options": ["many", "few", "a little", "much"],
     "correctAnswer": 2
   },
   {
-    "question": "The driver _____ a speeding ticket. The police are right behind him.",
-    "options": ["will get", "is going to get", "is getting", "gets"],
-    "correctAnswer": 1
+    "question": "When you rang, I … my bike.",
+    "options": ["used to clean", "clean", "cleaned", "was cleaning"],
+    "correctAnswer": 3
   },
   {
-    "question": "I gave the assistant ten euros and she gave me four euros _____",
-    "options": ["cash", "money", "change", "coins"],
+    "question": "Alan was so tired that he could … keep his eyes open.",
+    "options": ["even", "hard", "still", "hardly"],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Sam was … when she fell off the horse.",
+    "options": ["annoying", "embarrassing", "embarrassed", "disappointed"],
     "correctAnswer": 2
-  },
-  {
-    "question": "The children won’t go to sleep _____ we leave a light on outside their room.",
-    "options": ["except", "unless", "in spite of", "but"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "I’m sorry but the dress you want is not _____ in red.",
-    "options": ["possible", "economical", "available", "suitable"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "She used to _____ her living by delivering vegetables to a local market.",
-    "options": ["make", "get", "earn", "win"],
-    "correctAnswer": 2
-  },
-  {
-    "question": "You will spend at least one year working abroad _____ you can find out how things operate overseas.",
-    "options": ["so that", "because", "as long as", "so as to"],
-    "correctAnswer": 0
-  },
-  {
-    "question": "Many buildings which are currently in disuse could be _____ to other purposes.",
-    "options": ["put", "changed", "employed", "used"],
-    "correctAnswer": 1
-  },
-  {
-    "question": "We were lucky to get the tickets for the first _____ of the new concert.",
-    "options": ["action", "performance", "publication", "operation"],
-    "correctAnswer": 1
   }
-    ])
+]
+)
     // Hàm chọn đáp án
     const selectAnswer = (questionIndex, optionIndex) => {
       if (!isSubmitted.value) {
